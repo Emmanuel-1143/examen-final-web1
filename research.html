@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Research – T. Ramarozaka</title>
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<nav>
+  <a href="index.html" class="nav-logo">
+    <img src="./assets/logo.png" alt="T. Ramarozaka">
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html">HOME</a></li>
+    <li><a href="blog.html">BLOG</a></li>
+    <li><a href="courses.html">COURSES</a></li>
+    <li><a href="testimonials.html">TESTIMONIALS</a></li>
+    <li><a href="research.html" class="active">RESEARCH</a></li>
+  </ul>
+  <div class="nav-right">
+    <input class="nav-search" type="text" placeholder="Search anything…">
+        <button class="cart-btn" id="cartBtn">
+      <svg width="22" height="20" viewBox="0 0 22 20" fill="none">
+        <path d="M1 1h3l2 9h10l2-7H6" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="9" cy="17" r="1.5" fill="white"/>
+        <circle cx="16" cy="17" r="1.5" fill="white"/>
+      </svg>
+      <span class="cart-badge" id="cartBadge"></span>
+    </button>
+  </div>
+  <button class="nav-hamburger" id="navHamburger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+  <div class="nav-drawer" id="navDrawer">
+    <a href="index.html">Home</a>
+    <a href="blog.html">Blog</a>
+    <a href="courses.html">Courses</a>
+    <a href="testimonials.html">Testimonials</a>
+    <a href="research.html" class="active">Research</a>
+  </div>
+</nav>
+
+<div class="cart-dropdown" id="cartDropdown">
+  <div class="cart-header">
+    <span class="cart-title">Your cart</span>
+    <button class="cart-close" id="cartClose">×</button>
+  </div>
+  <div class="cart-items" id="cartItems">
+    <div class="cart-empty">Your cart is empty.</div>
+  </div>
+  <hr class="cart-divider">
+  <div class="cart-total"><span>TOTAL</span><span id="cartTotal">0 Ar</span></div>
+  <button class="confirm-btn" id="confirmBtn">CONFIRM ORDER</button>
+</div>
+
+<div class="toast" id="toast">
+  <span class="toast-emoji">🎉</span>
+  <div class="toast-body">
+    <div class="toast-title">Thank you so much for buying our course!</div>
+    <div class="toast-msg">We'll be in touch shortly with all the details. Welcome aboard!</div>
+  </div>
+  <button class="toast-close" id="toastClose">×</button>
+</div>
+
+
+<div class="page-hero">
+  <div class="section-tag">ACADEMIC WORK</div>
+  <h1>Research <em>papers</em></h1>
+  <p>My academic work focuses on multi-agent systems and normative frameworks, exploring how autonomous agents coordinate through norms and social structures in complex, distributed environments.</p>
+</div>
+
+<div class="papers-section">
+  <div class="papers-inner">
+
+    <div class="paper-item">
+      <div class="paper-header">
+        <div class="paper-tags">
+          <span class="paper-tag">Multi-Agent Systems</span>
+          <span class="paper-tag">Cartography</span>
+          <span class="paper-tag">GAMA</span>
+        </div>
+        <div class="paper-date">November 2024</div>
+      </div>
+      <div class="paper-title">Automatic Generation of Thematic Maps Using Multi-Agent Systems</div>
+      <div class="paper-authors">
+        I. H. Maminiaina, H. Rakotonirainy, J. Dinaharison, T. Ramarozaka, A. Razafinimaro
+        <span>·</span><span class="paper-venue">GAMA Days 2024</span>
+      </div>
+      <div class="paper-abstract">This paper presents an approach to automating the generation of thematic maps through multi-agent systems. Agents collaborate to process, interpret, and spatially organize geographic data, reducing the manual effort typically required in cartographic workflows. The system is demonstrated and evaluated within the GAMA simulation platform.</div>
+      <a href="#" class="read-pdf">📄 READ PDF</a>
+    </div>
+
+    <div class="paper-item">
+      <div class="paper-header">
+        <div class="paper-tags">
+          <span class="paper-tag">Multi-Agent Systems</span>
+          <span class="paper-tag">Norms</span>
+          <span class="paper-tag">PHD Thesis</span>
+        </div>
+        <div class="paper-date">January 2024</div>
+      </div>
+      <div class="paper-title">Prise en compte des normes dans les comportements des agents</div>
+      <div class="paper-authors">
+        T. Ramarozaka
+        <span>·</span><span class="paper-venue">Université de Fianarantsoa — Thèse de doctorat en Informatique</span>
+      </div>
+      <div class="paper-abstract">Cette thèse de doctorat explore comment les normes sociales et organisationnelles peuvent être intégrées dans les comportements des agents autonomes. Elle propose un cadre formel permettant aux agents de percevoir, interpréter et respecter les normes dans des environnements multi-agents complexes, avec des applications en simulation sociale et en systèmes distribués.</div>
+      <a href="#" class="read-pdf">📄 READ PDF</a>
+    </div>
+
+    <div class="paper-item">
+      <div class="paper-header">
+        <div class="paper-tags">
+          <span class="paper-tag">Multi-Agent Systems</span>
+          <span class="paper-tag">Norms</span>
+          <span class="paper-tag">Planning</span>
+        </div>
+        <div class="paper-date">September 2022</div>
+      </div>
+      <div class="paper-title">Extending Partial-Order Planning to Account for Norms in Agent Behavior</div>
+      <div class="paper-authors">
+        T. Ramarozaka, J. P. Müller, H. L. Rakotonirainy
+        <span>·</span><span class="paper-venue">Conference of the European Social Simulation Association, Springer Nature Switzerland</span>
+      </div>
+      <div class="paper-abstract">This paper proposes an extension of partial-order planning to integrate normative constraints into agent behavior. By incorporating norms directly into the planning process, agents can reason about socially acceptable action sequences while still achieving their goals. The approach is evaluated in the context of multi-agent simulations and discussed within the European Social Simulation community.</div>
+      <a href="#" class="read-pdf">📄 READ PDF</a>
+    </div>
+
+  </div>
+</div>
+
+<div class="footer-cta">
+  <h2>Interested in collaborating?</h2>
+  <p>Open to co-authoring, peer review, and academic consulting engagements.</p>
+  <div class="footer-cta-btns">
+    <a href="collabs.html" class="btn-pill">GET IN TOUCH</a>
+  </div>
+</div>
+<script src="cart.js"></script>
+
+</body>
+</html>

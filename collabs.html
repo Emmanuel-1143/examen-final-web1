@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Get in Touch – T. Ramarozaka</title>
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<nav>
+  <a href="index.html" class="nav-logo">
+    <img src="./assets/logo.png" alt="T. Ramarozaka">
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html">HOME</a></li>
+    <li><a href="blog.html">BLOG</a></li>
+    <li><a href="courses.html">COURSES</a></li>
+    <li><a href="testimonials.html">TESTIMONIALS</a></li>
+    <li><a href="research.html">RESEARCH</a></li>
+  </ul>
+  <div class="nav-right">
+    <input class="nav-search" type="text" placeholder="Search anything…">
+        <button class="cart-btn" id="cartBtn">
+      <svg width="22" height="20" viewBox="0 0 22 20" fill="none">
+        <path d="M1 1h3l2 9h10l2-7H6" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="9" cy="17" r="1.5" fill="white"/>
+        <circle cx="16" cy="17" r="1.5" fill="white"/>
+      </svg>
+      <span class="cart-badge" id="cartBadge"></span>
+    </button>
+  </div>
+  <button class="nav-hamburger" id="navHamburger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+  <div class="nav-drawer" id="navDrawer">
+    <a href="index.html">Home</a>
+    <a href="blog.html">Blog</a>
+    <a href="courses.html">Courses</a>
+    <a href="testimonials.html">Testimonials</a>
+    <a href="research.html">Research</a>
+  </div>
+</nav>
+
+<div class="cart-dropdown" id="cartDropdown">
+  <div class="cart-header">
+    <span class="cart-title">Your cart</span>
+    <button class="cart-close" id="cartClose">×</button>
+  </div>
+  <div class="cart-items" id="cartItems">
+    <div class="cart-empty">Your cart is empty.</div>
+  </div>
+  <hr class="cart-divider">
+  <div class="cart-total"><span>TOTAL</span><span id="cartTotal">0 Ar</span></div>
+  <button class="confirm-btn" id="confirmBtn">CONFIRM ORDER</button>
+</div>
+
+<div class="toast" id="toast">
+  <span class="toast-emoji">🎉</span>
+  <div class="toast-body">
+    <div class="toast-title">Thank you so much for buying our course!</div>
+    <div class="toast-msg">We'll be in touch shortly with all the details. Welcome aboard!</div>
+  </div>
+  <button class="toast-close" id="toastClose">×</button>
+</div>
+
+
+<div class="page-hero">
+  <div class="section-tag">GET IN TOUCH</div>
+  <h1>Let's work <em>together</em></h1>
+  <p>Whether you're a student, a company, a researcher, or an institution — tell me what you have in mind and let's see what we can build.</p>
+</div>
+
+<div class="page-layout">
+  <div>
+    <div class="intent-section">
+      <div class="intent-inner">
+        <div class="intent-label">I am reaching out for…</div>
+        <div class="intent-tabs">
+          <button class="intent-tab active" data-intent="course">📚 Book a course</button>
+          <button class="intent-tab" data-intent="consult">💼 Consultation</button>
+          <button class="intent-tab" data-intent="dev">⚙️ Development</button>
+          <button class="intent-tab" data-intent="research">🔬 Research collab</button>
+          <button class="intent-tab" data-intent="translation">🌐 Translation</button>
+          <button class="intent-tab" data-intent="other">✉️ Other</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="form-wrap" id="formWrap">
+      <div class="success-screen" id="successScreen">
+        <div class="success-emoji">🎉</div>
+        <div class="success-title">Message sent!</div>
+        <div class="success-msg">Thank you for reaching out. Tokimahery will get back to you within 48 hours. Welcome aboard.</div>
+        <a href="#" class="back-btn" id="backBtn">Send another message</a>
+      </div>
+
+      <form id="contactForm" novalidate>
+        <div class="form-grid">
+          <div class="form-section-title">About you</div>
+          <div class="form-group"><label class="form-label">First name <span>*</span></label><input class="form-input" type="text" placeholder="Hery" required></div>
+          <div class="form-group"><label class="form-label">Last name <span>*</span></label><input class="form-input" type="text" placeholder="Andriantsoa" required></div>
+          <div class="form-group"><label class="form-label">Email address <span>*</span></label><input class="form-input" type="email" placeholder="hery@email.com" required></div>
+          <div class="form-group"><label class="form-label">Phone number</label><input class="form-input" type="tel" placeholder="+261 34 00 000 00"></div>
+          <div class="form-group"><label class="form-label">Organisation / Institution</label><input class="form-input" type="text" placeholder="Company, university, NGO…"></div>
+          <div class="form-group"><label class="form-label">Country</label>
+            <select class="form-select"><option value="">Select a country…</option><option>Madagascar</option><option>France</option><option>Other</option></select>
+          </div>
+        </div>
+
+        <div class="form-grid" id="intentFields">
+          <div class="form-section-title" id="intentSectionTitle">Course details</div>
+          <!-- COURSE -->
+          <div class="form-group field-conditional visible" data-show="course">
+            <label class="form-label">Course interested in <span>*</span></label>
+            <select class="form-select"><option value="">Choose a course…</option><option>Web Development Fundamentals</option><option>Technical Translation Masterclass</option><option>Academic Writing &amp; Methodology</option><option>Java for Beginners</option><option>Relational Databases</option><option>Git &amp; Version Control</option><option>Other / Not listed</option></select>
+          </div>
+          <div class="form-group field-conditional visible" data-show="course">
+            <label class="form-label">Preferred format</label>
+            <select class="form-select"><option value="">Choose a format…</option><option>Online</option><option>Offline – Antananarivo</option><option>Hybrid</option></select>
+          </div>
+          <!-- CONSULT -->
+          <div class="form-group field-conditional" data-show="consult">
+            <label class="form-label">Consultation type <span>*</span></label>
+            <select class="form-select"><option value="">Select a type…</option><option>Technical architecture review</option><option>Backend development audit</option><option>Academic / research consulting</option><option>Pedagogical strategy</option><option>Other</option></select>
+          </div>
+          <div class="form-group field-conditional" data-show="consult">
+            <label class="form-label">Budget range</label>
+            <select class="form-select"><option value="">Select a range…</option><option>Under 100,000 Ar</option><option>100,000 – 500,000 Ar</option><option>500,000 – 1,000,000 Ar</option><option>Above 1,000,000 Ar</option></select>
+          </div>
+          <!-- DEV -->
+          <div class="form-group field-conditional" data-show="dev">
+            <label class="form-label">Project type <span>*</span></label>
+            <select class="form-select"><option value="">Select a type…</option><option>Web application (full-stack)</option><option>Backend API</option><option>School / management system</option><option>Data processing / automation</option><option>Other</option></select>
+          </div>
+          <div class="form-group field-conditional" data-show="dev">
+            <label class="form-label">Estimated timeline</label>
+            <select class="form-select"><option value="">Select…</option><option>Less than 1 month</option><option>1 – 3 months</option><option>3 – 6 months</option><option>Ongoing / long term</option></select>
+          </div>
+          <!-- RESEARCH -->
+          <div class="form-group field-conditional" data-show="research">
+            <label class="form-label">Research area <span>*</span></label>
+            <select class="form-select"><option value="">Select an area…</option><option>Multi-agent systems</option><option>Normative frameworks</option><option>Cartography / spatial simulation</option><option>Pedagogy &amp; computer science education</option><option>Other</option></select>
+          </div>
+          <div class="form-group field-conditional" data-show="research">
+            <label class="form-label">Collaboration type</label>
+            <select class="form-select"><option value="">Select…</option><option>Co-authoring</option><option>Peer review</option><option>Academic consulting</option><option>PhD co-supervision</option></select>
+          </div>
+          <!-- TRANSLATION -->
+          <div class="form-group field-conditional" data-show="translation">
+            <label class="form-label">Language pair <span>*</span></label>
+            <select class="form-select"><option value="">Select…</option><option>French → English</option><option>English → French</option><option>Malagasy → French</option><option>Malagasy → English</option><option>Other combination</option></select>
+          </div>
+          <div class="form-group field-conditional" data-show="translation">
+            <label class="form-label">Document type</label>
+            <select class="form-select"><option value="">Select…</option><option>Technical documentation</option><option>Academic paper</option><option>Legal / administrative</option><option>Website / UI content</option><option>Other</option></select>
+          </div>
+        </div>
+
+        <div class="form-full">
+          <div class="form-group">
+            <label class="form-label">Preferred availability</label>
+            <div class="check-grid">
+              <label class="check-item"><input type="checkbox"><span class="check-box"></span><span class="check-text">Weekday mornings</span></label>
+              <label class="check-item"><input type="checkbox"><span class="check-box"></span><span class="check-text">Weekday afternoons</span></label>
+              <label class="check-item"><input type="checkbox"><span class="check-box"></span><span class="check-text">Weekday evenings</span></label>
+              <label class="check-item"><input type="checkbox"><span class="check-box"></span><span class="check-text">Weekends</span></label>
+              <label class="check-item"><input type="checkbox"><span class="check-box"></span><span class="check-text">Flexible / anytime</span></label>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-full">
+          <div class="form-group">
+            <label class="form-label">Your message <span>*</span></label>
+            <textarea class="form-textarea" placeholder="Tell me more about your project, your goals, your timeline, or any specific question you have…"></textarea>
+          </div>
+        </div>
+
+        <div class="form-full">
+          <div class="form-group">
+            <label class="form-label">Attach a file</label>
+            <div class="file-drop" id="fileDrop">
+              <input type="file" id="fileInput" accept=".pdf,.doc,.docx,.txt,.zip">
+              <div class="file-icon">📎</div>
+              <div class="file-text"><strong>Click to browse</strong> or drag and drop<br>PDF, DOC, DOCX, TXT, ZIP — max 10MB</div>
+              <div class="file-name" id="fileName"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="privacy-row">
+          <input type="checkbox" id="privacyCheck">
+          <label class="privacy-box" for="privacyCheck"></label>
+          <div class="privacy-text">I agree that my information will be used to respond to this request. No data will be shared with third parties. <a href="#">Read the privacy policy.</a></div>
+        </div>
+
+        <div class="submit-row">
+          <div class="submit-note">Response within 24–48 hours.</div>
+          <button class="submit-btn" type="submit">SEND MESSAGE →</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <aside class="info-sidebar">
+    <div class="info-card"><div class="info-card-icon">📚</div><div class="info-card-title">Courses & Training</div><div class="info-divider"></div><div class="info-card-text">Online, offline, and hybrid formats. Individual or group sessions adapted to your level and goals.</div></div>
+    <div class="info-card"><div class="info-card-icon">💼</div><div class="info-card-title">Consulting</div><div class="info-divider"></div><div class="info-card-text">Architecture reviews, backend audits, academic strategy. Clear deliverables, honest assessments.</div></div>
+    <div class="info-card"><div class="info-card-icon">⚙️</div><div class="info-card-title">Development</div><div class="info-divider"></div><div class="info-card-text">Clean, maintainable software. From simple APIs to full school management platforms.</div></div>
+    <div class="info-card"><div class="info-card-icon">🔬</div><div class="info-card-title">Research</div><div class="info-divider"></div><div class="info-card-text">Co-authoring, peer review, academic consulting. Focused on multi-agent systems and normative frameworks.</div></div>
+    <div class="info-card red-card"><div class="info-card-title">⏱ Response time</div><div class="info-divider"></div><div class="info-card-text">All messages receive a response within 24 to 48 hours, usually sooner.</div></div>
+  </aside>
+</div>
+
+<script src="collabs.js"></script>
+<script src="cart.js"></script>
+</body>
+</html>

@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Testimonials – T. Ramarozaka</title>
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<nav>
+  <a href="index.html" class="nav-logo">
+    <img src="./assets/logo.png" alt="T. Ramarozaka">
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html">HOME</a></li>
+    <li><a href="blog.html">BLOG</a></li>
+    <li><a href="courses.html">COURSES</a></li>
+    <li><a href="testimonials.html" class="active">TESTIMONIALS</a></li>
+    <li><a href="research.html">RESEARCH</a></li>
+  </ul>
+  <div class="nav-right">
+    <input class="nav-search" type="text" placeholder="Search anything…">
+        <button class="cart-btn" id="cartBtn">
+      <svg width="22" height="20" viewBox="0 0 22 20" fill="none">
+        <path d="M1 1h3l2 9h10l2-7H6" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="9" cy="17" r="1.5" fill="white"/>
+        <circle cx="16" cy="17" r="1.5" fill="white"/>
+      </svg>
+      <span class="cart-badge" id="cartBadge"></span>
+    </button>
+  </div>
+  <button class="nav-hamburger" id="navHamburger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+  <div class="nav-drawer" id="navDrawer">
+    <a href="index.html">Home</a>
+    <a href="blog.html">Blog</a>
+    <a href="courses.html">Courses</a>
+    <a href="testimonials.html" class="active">Testimonials</a>
+    <a href="research.html">Research</a>
+  </div>
+</nav>
+
+<div class="cart-dropdown" id="cartDropdown">
+  <div class="cart-header">
+    <span class="cart-title">Your cart</span>
+    <button class="cart-close" id="cartClose">×</button>
+  </div>
+  <div class="cart-items" id="cartItems">
+    <div class="cart-empty">Your cart is empty.</div>
+  </div>
+  <hr class="cart-divider">
+  <div class="cart-total"><span>TOTAL</span><span id="cartTotal">0 Ar</span></div>
+  <button class="confirm-btn" id="confirmBtn">CONFIRM ORDER</button>
+</div>
+
+<div class="toast" id="toast">
+  <span class="toast-emoji">🎉</span>
+  <div class="toast-body">
+    <div class="toast-title">Thank you so much for buying our course!</div>
+    <div class="toast-msg">We'll be in touch shortly with all the details. Welcome aboard!</div>
+  </div>
+  <button class="toast-close" id="toastClose">×</button>
+</div>
+
+
+<div class="page-hero">
+  <div class="section-tag">SOCIAL PROOF</div>
+  <h1>What people <em>say</em></h1>
+  <p>Hundreds of students, collaborators, and clients have trusted Tokimahery's expertise. Here's what they have to say.</p>
+</div>
+
+<!-- STUDENTS -->
+<div class="testimonial-section">
+  <div class="section-inner">
+    <div class="section-tag-left">STUDENTS</div>
+    <div class="students-grid">
+      <div class="student-card">
+        <div class="card-top">
+          <div class="avatar"><img src="https://picsum.photos/seed/s1/80/80" alt="Soa Mariaka"></div>
+          <div><div class="card-name">Soa Mariaka, Promotion Mpamakilay, HEI (2021–2024)</div><div class="card-role">student</div></div>
+        </div>
+        <div class="card-divider"></div>
+        <div class="card-quote">A precious aid, a light shining upon every step of my journey</div>
+        <div class="stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div>
+      </div>
+      <div class="student-card">
+        <div class="card-top">
+          <div class="avatar"><img src="https://picsum.photos/seed/s2/80/80" alt="Faniry Keziah"></div>
+          <div><div class="card-name">Faniry Keziah, Promotion Mpamakilay, HEI (2022–2025)</div><div class="card-role">student</div></div>
+        </div>
+        <div class="card-divider"></div>
+        <div class="card-quote">An inspiring mentor who transforms complex concepts into clear and structured knowledge. The discipline and rigor I learned here shaped the way I approach every technical challenge today.</div>
+        <div class="stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div>
+      </div>
+      <div class="student-card">
+        <div class="card-top">
+          <div class="avatar"><img src="https://picsum.photos/seed/s3/80/80" alt="Ando Ramanantsoa"></div>
+          <div><div class="card-name">Ando Ramanantsoa, Promotion Avotra, HEI (2021–2024)</div><div class="card-role">student</div></div>
+        </div>
+        <div class="card-divider"></div>
+        <div class="card-quote">More than courses, it was a mindset shift. Learning how to think structurally about databases and algorithms changed my confidence as a developer.</div>
+        <div class="stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div>
+      </div>
+      <div class="student-card">
+        <div class="card-top">
+          <div class="avatar"><img src="https://picsum.photos/seed/s4/80/80" alt="Dinasoa Ratsimba"></div>
+          <div><div class="card-name">Dinasoa Ratsimba, Promotion Avotra, HEI (2022–2025)</div><div class="card-role">student</div></div>
+        </div>
+        <div class="card-divider"></div>
+        <div class="card-quote">The emphasis on fundamentals — Git, SQL, system design — prepared me for real-world projects. Every assignment felt practical and meaningful.</div>
+        <div class="stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div>
+      </div>
+      <div class="student-card">
+        <div class="card-top">
+          <div class="avatar"><img src="https://picsum.photos/seed/s5/80/80" alt="Judicael Randrianjato"></div>
+          <div><div class="card-name">Judicael Randrianjato, Promotion Mpamakilay, HEI (2021–2024)</div><div class="card-role">student</div></div>
+        </div>
+        <div class="card-divider"></div>
+        <div class="card-quote">Demanding but fair. The standards were high, yet the support was constant. I learned discipline, autonomy, and how to truly understand what I build.</div>
+        <div class="stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- COLLABORATORS -->
+<div class="testimonial-section alt">
+  <div class="section-inner">
+    <div class="section-tag-left">COLLABORATORS</div>
+    <div class="collab-grid">
+      <div class="collab-card">
+        <div class="collab-quote">"From algorithm storytelling to backend architecture, every lesson connected theory with practice. It pushed me to go beyond just 'making it work.'"</div>
+        <div class="collab-bottom"><div class="avatar"><img src="https://picsum.photos/seed/c1/80/80" alt="Mayah"></div><div><div class="collab-name">Mayah Andriatsitohaina, Promotion Avotra, HEI (2023–2026)</div><div class="collab-role">collaborator</div></div></div>
+      </div>
+      <div class="collab-card">
+        <div class="collab-quote">"The way operating systems and databases were taught made abstract concepts concrete. I now approach technical problems with clarity and structure."</div>
+        <div class="collab-bottom"><div class="avatar"><img src="https://picsum.photos/seed/c2/80/80" alt="Axel"></div><div><div class="collab-name">Axel, Promotion Mpamakilay, HEI (2022–2025)</div><div class="collab-role">collaborator</div></div></div>
+      </div>
+      <div class="collab-card">
+        <div class="collab-quote">"Beyond coding, I gained professional communication skills and technical English confidence. That made a real difference during internships."</div>
+        <div class="collab-bottom"><div class="avatar"><img src="https://picsum.photos/seed/c3/80/80" alt="Tolojanahary"></div><div><div class="collab-name">Tolojanahary Randrambelo, Promotion Avotra, HEI (2023–2026)</div><div class="collab-role">collaborator</div></div></div>
+      </div>
+      <div class="collab-card">
+        <div class="collab-quote">"The rigor in project reviews and exam preparation pushed me to exceed my limits. It was challenging, but it prepared me for industry expectations."</div>
+        <div class="collab-bottom"><div class="avatar"><img src="https://picsum.photos/seed/c4/80/80" alt="Fiantso"></div><div><div class="collab-name">Fiantso Harena, Promotion Mpamakilay, HEI (2021–2024)</div><div class="collab-role">collaborator</div></div></div>
+      </div>
+      <div class="collab-card">
+        <div class="collab-quote">"A rare combination of technical depth and pedagogical clarity. Working alongside Tokimahery elevated the quality of everything we built together."</div>
+        <div class="collab-bottom"><div class="avatar"><img src="https://picsum.photos/seed/c5/80/80" alt="Ravo"></div><div><div class="collab-name">Ravo Rakotondrabe</div><div class="collab-role">collaborator</div></div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- CUSTOMERS -->
+<div class="testimonial-section">
+  <div class="section-inner">
+    <div class="section-tag-left">CUSTOMERS</div>
+    <div class="customer-grid">
+      <div class="customer-card">
+        <div class="customer-stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div>
+        <div class="customer-quote">"The translation work delivered was precise, fast, and culturally nuanced. Exactly what our project needed."</div>
+        <div class="customer-bottom"><div class="avatar"><img src="https://picsum.photos/seed/cu1/80/80" alt="Hery"></div><div><div class="customer-name">Hery Andriantsoa</div><div class="customer-role">customer</div></div></div>
+      </div>
+      <div class="customer-card">
+        <div class="customer-stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div>
+        <div class="customer-quote">"We hired Tokimahery to consult on our backend architecture. The recommendations were pragmatic and immediately actionable."</div>
+        <div class="customer-bottom"><div class="avatar"><img src="https://picsum.photos/seed/cu2/80/80" alt="Lalaina"></div><div><div class="customer-name">Lalaina Rasolofo</div><div class="customer-role">customer</div></div></div>
+      </div>
+      <div class="customer-card">
+        <div class="customer-stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star empty">★</span></div>
+        <div class="customer-quote">"Professional, responsive, and thorough. The deliverables exceeded our expectations in both quality and timeliness."</div>
+        <div class="customer-bottom"><div class="avatar"><img src="https://picsum.photos/seed/cu3/80/80" alt="Miora"></div><div><div class="customer-name">Miora Randriamihaja</div><div class="customer-role">customer</div></div></div>
+      </div>
+      <div class="customer-card">
+        <div class="customer-stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div>
+        <div class="customer-quote">"Tokimahery helped us untangle a legacy codebase that had been holding us back for years. Clear roadmap, clean execution."</div>
+        <div class="customer-bottom"><div class="avatar"><img src="https://picsum.photos/seed/cu4/80/80" alt="Njaka"></div><div><div class="customer-name">Njaka Rakotomalala</div><div class="customer-role">customer</div></div></div>
+      </div>
+      <div class="customer-card">
+        <div class="customer-stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div>
+        <div class="customer-quote">"From scoping to delivery, the whole process was smooth and transparent. I would not hesitate to work together again."</div>
+        <div class="customer-bottom"><div class="avatar"><img src="https://picsum.photos/seed/cu5/80/80" alt="Sitraka"></div><div><div class="customer-name">Sitraka Andriamanantena</div><div class="customer-role">customer</div></div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="footer-cta">
+  <h2>Join them.</h2>
+  <p>Whether you want to learn, collaborate, or get something built — Tokimahery is ready to help you move forward.</p>
+  <div class="footer-cta-btns">
+    <a href="courses.html" class="btn-pill1">BOOK A COURSE</a>
+    <a href="collabs.html" class="btn-pill">COLLABORATE</a>
+  </div>
+</div>
+
+
+<script src="cart.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>T. Ramarozaka – Consultant · Teacher · Dev</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <a href="index.html" class="nav-logo">
+    <img src="./assets/logo.png" alt="T. Ramarozaka">
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html" class="active">HOME</a></li>
+    <li><a href="blog.html">BLOG</a></li>
+    <li><a href="courses.html">COURSES</a></li>
+    <li><a href="testimonials.html">TESTIMONIALS</a></li>
+    <li><a href="research.html">RESEARCH</a></li>
+  </ul>
+  <div class="nav-right">
+    <input class="nav-search" type="text" placeholder="Search anything…">
+    <button class="cart-btn" id="cartBtn">
+      <svg width="22" height="20" viewBox="0 0 22 20" fill="none">
+        <path d="M1 1h3l2 9h10l2-7H6" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="9" cy="17" r="1.5" fill="white"/>
+        <circle cx="16" cy="17" r="1.5" fill="white"/>
+      </svg>
+      <span class="cart-badge" id="cartBadge"></span>
+    </button>
+  </div>
+  <button class="nav-hamburger" id="navHamburger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+  <div class="nav-drawer" id="navDrawer">
+    <a href="index.html" class="active">Home</a>
+    <a href="blog.html">Blog</a>
+    <a href="courses.html">Courses</a>
+    <a href="testimonials.html">Testimonials</a>
+    <a href="research.html">Research</a>
+  </div>
+</nav>
+
+<div class="cart-dropdown" id="cartDropdown">
+  <div class="cart-header">
+    <span class="cart-title">Your cart</span>
+    <button class="cart-close" id="cartClose">×</button>
+  </div>
+  <div class="cart-items" id="cartItems">
+    <div class="cart-empty">Your cart is empty.</div>
+  </div>
+  <hr class="cart-divider">
+  <div class="cart-total"><span>TOTAL</span><span id="cartTotal">0 Ar</span></div>
+  <button class="confirm-btn" id="confirmBtn">CONFIRM ORDER</button>
+</div>
+
+<div class="toast" id="toast">
+  <span class="toast-emoji">🎉</span>
+  <div class="toast-body">
+    <div class="toast-title">Thank you so much for buying our course!</div>
+    <div class="toast-msg">We'll be in touch shortly with all the details. Welcome aboard!</div>
+  </div>
+  <button class="toast-close" id="toastClose">×</button>
+</div>
+
+
+<section id="home">
+  <div class="hero-dot"></div>
+  <div class="hero-inner">
+    <div class="hero-left">
+      <div class="hero-tag">PORTFOLIO &amp; SERVICES</div>
+      <h1 class="hero-name">
+        Tokimahery<br>
+        <span class="hero-name-italic">Ramarozaka</span>
+      </h1>
+      <div class="hero-roles">CONSULTANT · TEACHER · DEVELOPER · TRANSLATOR · PHD</div>
+      <p class="hero-desc">Bridging knowledge across disciplines — from cutting-edge software development to academic research and multilingual expertise.</p>
+      <div class="hero-btns">
+        <a href="courses.html" class="btn-primary">Book a course</a>
+        <a href="#about" class="btn-outline">About me</a>
+      </div>
+      <a href="collabs.html" class="hero-collab">ASK FOR A COLLABORATION →</a>
+      <div class="hero-socials">
+        <a href="https://web.facebook.com/tokimahery" target="_blank">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+        </a>
+        <a href="https://www.youtube.com/@tokimaheryramarozaka2116" target="_blank">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46A2.78 2.78 0 0 0 1.46 6.42 29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58 2.78 2.78 0 0 0 1.95 1.96C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.96A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" fill="white"/></svg>
+        </a>
+        <a href="https://www.instagram.com/rtokimahery/?hl=fr" target="_blank">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+        </a>
+        <a href="https://www.linkedin.com/in/tokimahery-ramarozaka-b2132224b/edit/forms/next-action/after-connect-add-position/" target="_blank">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="hero-image-wrap">
+      <div class="hero-circle-outer"></div>
+      <div class="hero-circle-mid"></div>
+      <div class="hero-circle-inner">
+        <div class="photo-placeholder">
+          <img src="./assets/square-image.jpg" alt="Dr Toky">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="about-inner">
+    <div class="about-grid">
+      <div class="about-heading">
+        <div class="section-tag-left">WHO I AM</div>
+        <div class="about-title">About<em>me</em></div>
+      </div>
+      <div class="about-text">
+        <p>I am a PhD researcher studying complex systems through agent-based modeling and simulation. However, teaching is my ikigai; it is driven by a deep commitment to helping students grow beyond what they thought possible.</p>
+        <p>It is not an accessory to my work — it is its foundation and its energy. Research sharpens my thinking; the classroom gives it meaning. And as a developer, I turn ideas into clean, reliable software built to last.</p>
+        <div class="about-stats">
+          <div>
+            <div class="stat-num">9</div>
+            <div class="stat-label">Years Experience</div>
+          </div>
+          <div>
+            <div class="stat-num">800+</div>
+            <div class="stat-label">Students Taught</div>
+          </div>
+          <div>
+            <div class="stat-num">20+</div>
+            <div class="stat-label">Topics</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="courses">
+  <div class="courses-inner">
+    <div class="courses-heading">
+      <div class="section-tag">LEARNING</div>
+      <div class="courses-title">Courses <em>online</em><br>and offline</div>
+    </div>
+    <div class="courses-grid">
+      <div class="course-card">
+        <span class="course-tag tag-dev">Development</span>
+        <div class="course-name">Web Development Fundamentals</div>
+        <div class="course-meta"><span>Online</span><span>8 weeks</span></div>
+      </div>
+      <div class="course-card">
+        <span class="course-tag tag-translation">Translation</span>
+        <div class="course-name">Technical Translation Masterclass</div>
+        <div class="course-meta"><span>Hybrid</span><span>6 weeks</span></div>
+      </div>
+      <div class="course-card">
+        <span class="course-tag tag-research">Research</span>
+        <div class="course-name">Academic Writing &amp; Methodology</div>
+        <div class="course-meta"><span>Offline</span><span>10 weeks</span></div>
+      </div>
+    </div>
+    <div class="view-all"><a href="courses.html">VIEW ALL COURSES →</a></div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="exp-inner">
+    <div class="section-tag-left">BACKGROUND</div>
+    <div class="exp-title">Experience</div>
+    <div class="exp-grid">
+      <div class="exp-card">
+        <div class="exp-year">2026 – PRESENT</div>
+        <div class="exp-job">Consultant</div>
+        <div class="exp-org">Independent</div>
+        <div class="exp-desc">Advising, teaching, on a much more singular level for all societies, and developing scalable solutions</div>
+      </div>
+      <div class="exp-card">
+        <div class="exp-year">2021 – 2026</div>
+        <div class="exp-job">Study Coordinator | Back-end developer</div>
+        <div class="exp-org">HEI Madagascar (Haute École d'Informatique), Antananarivo</div>
+        <div class="exp-desc">Responsible of studies, permanent teacher for 5 different topics, as well as some back-end development on the school management app</div>
+      </div>
+      <div class="exp-card">
+        <div class="exp-year">2024</div>
+        <div class="exp-job">PhD in Computer Science</div>
+        <div class="exp-org">Université de Fianarantsoa</div>
+        <div class="exp-desc">A self-founded PhD on modeling complex systems, between the university of Fianarantsoa, and CIRAD, Montpellier, titled: Accounting for norms in agent-based modeling</div>
+      </div>
+      <div class="exp-card">
+        <div class="exp-year">2017 – 2020</div>
+        <div class="exp-job">Teacher</div>
+        <div class="exp-org">ESMIA (École Supérieure de Management et d'Informatique Appliquée), Antananarivo</div>
+        <div class="exp-desc">Taught over 14 different topics from first years to Master degree. Mentoring students from small projects to technical ones</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="footer-cta">
+  <h2>Ready to collaborate?</h2>
+  <p>Whether you're looking for a course, a consultation, or a translation — let's talk.</p>
+  <div class="footer-cta-btns">
+    <a href="collabs.html" class="btn-pill">GET IN TOUCH</a>
+  </div>
+</div>
+<div class="cart-dropdown" id="cartDropdown">
+  <div class="cart-header"><span class="cart-title">Your cart</span><button class="cart-close" id="cartClose">×</button></div>
+  <div class="cart-items" id="cartItems"><div class="cart-empty">Your cart is empty.</div></div>
+  <hr class="cart-divider">
+  <div class="cart-total"><span>TOTAL</span><span id="cartTotal">0 Ar</span></div>
+  <button class="confirm-btn" id="confirmBtn">CONFIRM ORDER</button>
+</div>
+<div class="toast" id="toast"><span class="toast-emoji">🎉</span><div class="toast-body"><div class="toast-title">Thank you so much for buying our course!</div><div class="toast-msg">We'll be in touch shortly with all the details. Welcome aboard!</div></div><button class="toast-close" id="toastClose">×</button></div>
+
+<script src="cart.js"></script>
+
+</body>
+</html>

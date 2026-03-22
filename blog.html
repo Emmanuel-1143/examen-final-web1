@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Blog – T. Ramarozaka</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <a href="index.html" class="nav-logo">
+    <img src="./assets/logo.png" alt="T. Ramarozaka">
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html">HOME</a></li>
+    <li><a href="blog.html" class="active">BLOG</a></li>
+    <li><a href="courses.html">COURSES</a></li>
+    <li><a href="testimonials.html">TESTIMONIALS</a></li>
+    <li><a href="research.html">RESEARCH</a></li>
+  </ul>
+  <div class="nav-right">
+    <input class="nav-search" type="text" placeholder="Search anything…">
+      <button class="cart-btn" id="cartBtn">
+      <svg width="22" height="20" viewBox="0 0 22 20" fill="none">
+        <path d="M1 1h3l2 9h10l2-7H6" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="9" cy="17" r="1.5" fill="white"/>
+        <circle cx="16" cy="17" r="1.5" fill="white"/>
+      </svg>
+      <span class="cart-badge" id="cartBadge"></span>
+    </button>
+  </div>
+  <button class="nav-hamburger" id="navHamburger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+  <div class="nav-drawer" id="navDrawer">
+    <a href="index.html">Home</a>
+    <a href="blog.html" class="active">Blog</a>
+    <a href="courses.html">Courses</a>
+    <a href="testimonials.html">Testimonials</a>
+    <a href="research.html">Research</a>
+  </div>
+</nav>
+
+<div class="cart-dropdown" id="cartDropdown">
+  <div class="cart-header">
+    <span class="cart-title">Your cart</span>
+    <button class="cart-close" id="cartClose">×</button>
+  </div>
+  <div class="cart-items" id="cartItems">
+    <div class="cart-empty">Your cart is empty.</div>
+  </div>
+  <hr class="cart-divider">
+  <div class="cart-total"><span>TOTAL</span><span id="cartTotal">0 Ar</span></div>
+  <button class="confirm-btn" id="confirmBtn">CONFIRM ORDER</button>
+</div>
+
+<div class="toast" id="toast">
+  <span class="toast-emoji">🎉</span>
+  <div class="toast-body">
+    <div class="toast-title">Thank you so much for buying our course!</div>
+    <div class="toast-msg">We'll be in touch shortly with all the details. Welcome aboard!</div>
+  </div>
+  <button class="toast-close" id="toastClose">×</button>
+</div>
+
+
+<div class="page-hero">
+  <div class="section-tag">WRITING</div>
+  <h1>The <em>blog</em></h1>
+  <p>Thoughts on teaching, software engineering, languages, and everything in between.</p>
+</div>
+
+<div class="blog-layout">
+  <div>
+    <div class="post-list" id="postList"></div>
+    <div class="pagination" id="pagination"></div>
+  </div>
+  <aside class="sidebar">
+    <div>
+      <div class="sidebar-title">ARCHIVES</div>
+      <div class="archive-list">
+        <div class="archive-item"><span>January 2026</span><span class="archive-count">2</span></div>
+        <div class="archive-item"><span>February 2026</span><span class="archive-count">1</span></div>
+      </div>
+    </div>
+    <div>
+      <div class="sidebar-title">NEWSLETTER</div>
+      <div class="newsletter-text">Get new articles straight to your inbox. No spam, ever.</div>
+      <div id="newsletterForm">
+        <input class="newsletter-input" id="newsletterInput" type="email" placeholder="your@email.com">
+        <button class="subscribe-btn" id="subscribeBtn">SUBSCRIBE</button>
+      </div>
+      <div class="newsletter-confirm" id="newsletterConfirm">You're in! Talk soon 👋</div>
+    </div>
+    <div>
+      <div class="sidebar-title">ON YOUTUBE</div>
+      <div class="yt-text">Latest videos from the channel.</div>
+      <div class="yt-list">
+        <div>
+          <iframe class="yt-embed" src="https://www.youtube.com/embed/lFbTlHd5MuU" title="Counter App with Pharo" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+          <div class="yt-label">Counter App with Pharo</div>
+        </div>
+        <div>
+          <iframe class="yt-embed" src="https://www.youtube.com/embed/XkBBXCo_8xU" title="Build a DSL with Pharo" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+          <div class="yt-label">Build a DSL with Pharo</div>
+        </div>
+        <div>
+          <iframe class="yt-embed" src="https://www.youtube.com/embed/KJQjivRiTKw" title="My keyboard addiction" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+          <div class="yt-label">My keyboard addiction</div>
+        </div>
+      </div>
+      <a href="https://youtube.com" class="yt-view-all" target="_blank">VIEW ALL VIDEOS →</a>
+    </div>
+  </aside>
+</div>
+
+<div class="footer-cta">
+  <h2>Want to go deeper?</h2>
+  <p>Explore the courses or get in touch for a consultation.</p>
+  <div class="footer-cta-btns">
+    <a href="collabs.html" class="btn-pill">GET IN TOUCH</a>
+  </div>
+</div>
+
+<script src="blog.js"></script>
+<script src="cart.js"></script>
+</body>
+</html>

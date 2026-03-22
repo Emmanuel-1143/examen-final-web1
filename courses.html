@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Courses – T. Ramarozaka</title>
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<nav>
+  <a href="index.html" class="nav-logo">
+    <img src="./assets/logo.png" alt="T. Ramarozaka">
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html">HOME</a></li>
+    <li><a href="blog.html">BLOG</a></li>
+    <li><a href="courses.html" class="active">COURSES</a></li>
+    <li><a href="testimonials.html">TESTIMONIALS</a></li>
+    <li><a href="research.html">RESEARCH</a></li>
+  </ul>
+  <div class="nav-right">
+    <input class="nav-search" type="text" placeholder="Search anything…">
+    <button class="cart-btn" id="cartBtn">
+      <svg width="22" height="20" viewBox="0 0 22 20" fill="none">
+        <path d="M1 1h3l2 9h10l2-7H6" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="9" cy="17" r="1.5" fill="white"/>
+        <circle cx="16" cy="17" r="1.5" fill="white"/>
+      </svg>
+      <span class="cart-badge" id="cartBadge"></span>
+    </button>
+  </div>
+  <button class="nav-hamburger" id="navHamburger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+  <div class="nav-drawer" id="navDrawer">
+    <a href="index.html">Home</a>
+    <a href="blog.html">Blog</a>
+    <a href="courses.html" class="active">Courses</a>
+    <a href="testimonials.html">Testimonials</a>
+    <a href="research.html">Research</a>
+  </div>
+</nav>
+
+<div class="cart-dropdown" id="cartDropdown">
+  <div class="cart-header">
+    <span class="cart-title">Your cart</span>
+    <button class="cart-close" id="cartClose">×</button>
+  </div>
+  <div class="cart-items" id="cartItems">
+    <div class="cart-empty">Your cart is empty.</div>
+  </div>
+  <hr class="cart-divider">
+  <div class="cart-total"><span>TOTAL</span><span id="cartTotal">0 Ar</span></div>
+  <button class="confirm-btn" id="confirmBtn">CONFIRM ORDER</button>
+</div>
+
+<div class="toast" id="toast">
+  <span class="toast-emoji">🎉</span>
+  <div class="toast-body">
+    <div class="toast-title">Thank you so much for buying our course!</div>
+    <div class="toast-msg">We'll be in touch shortly with all the details. Welcome aboard!</div>
+  </div>
+  <button class="toast-close" id="toastClose">×</button>
+</div>
+
+<div class="page-hero">
+  <div class="section-tag">LEARNING</div>
+  <h1>All <em>courses</em></h1>
+  <p>Online and offline courses across development, translation, and research. Find the one that fits your level and goals.</p>
+</div>
+
+<div class="filters-bar">
+  <div class="filter-group">
+    <div class="filter-label">Language</div>
+    <div class="flags">
+      <button class="flag-btn" data-lang="MG" title="Malagasy"><img src="./assets/Image1.png" alt="MG"></button>
+      <button class="flag-btn" data-lang="FR" title="French"><img src="./assets/Image2.png" alt="FR"></button>
+      <button class="flag-btn" data-lang="EN" title="English"><img src="./assets/Image3.png" alt="EN"></button>
+    </div>
+  </div>
+  <div class="filter-group">
+    <div class="filter-label">Technology</div>
+    <select class="filter-select" id="techFilter">
+      <option value="">All technologies</option>
+      <option value="javascript">JavaScript</option>
+      <option value="java">Java</option>
+      <option value="sql">SQL</option>
+      <option value="git">Git</option>
+      <option value="translation">Translation</option>
+    </select>
+  </div>
+  <div class="filter-group">
+    <div class="filter-label">Level</div>
+    <select class="filter-select" id="levelFilter">
+      <option value="">All levels</option>
+      <option value="beginner">Beginner</option>
+      <option value="intermediate">Intermediate</option>
+      <option value="advanced">Advanced</option>
+    </select>
+  </div>
+  <div class="filter-group price-range-wrap">
+    <div class="filter-label">Price Range <span class="price-val" id="priceLabel">0 Ar – 300,000 Ar</span></div>
+    <div class="range-track" id="rangeTrack">
+      <div class="range-fill" id="rangeFill"></div>
+      <input type="range" class="range-input" id="rangeMin" min="0" max="300000" step="5000" value="0">
+      <input type="range" class="range-input" id="rangeMax" min="0" max="300000" step="5000" value="300000">
+    </div>
+  </div>
+  <div class="filter-group">
+    <div class="filter-label">Search</div>
+    <input type="text" class="filter-search" id="keywordFilter" placeholder="Keywords…">
+  </div>
+  <button class="clear-all" id="clearAll">CLEAR ALL</button>
+</div>
+
+<div class="courses-section">
+  <div class="found-count" id="foundCount"></div>
+  <div class="courses-grid" id="coursesGrid"></div>
+</div>
+
+<div class="footer-cta">
+  <h2>Not sure where to start?</h2>
+  <p>Book a free discovery call and find the course that fits your goals and schedule.</p>
+  <div class="footer-cta-btns">
+    <a href="collabs.html" class="btn-pill">GET IN TOUCH</a>
+  </div>
+</div>
+<script src="cart.js"></script>
+<script src="courses.js"></script>
+</body>
+</html>cv
